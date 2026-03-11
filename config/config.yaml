@@ -1,0 +1,33 @@
+apis:
+  # Atlas 聚合平台
+  atlas_base_url: "https://api.atlas-api.xxx"  # 替换为实际地址
+  atlas_api_key: ""
+
+  # LLM - Claude Haiku（性价比最高）
+  llm_provider: "anthropic"  # anthropic | openai | 可替换
+  llm_model: "claude-haiku-4-5"
+  anthropic_api_key: ""
+
+  # TTS - Azure（免费额度 50万字/月）
+  tts_provider: "azure"  # azure | volcengine
+  azure_tts_key: ""
+  azure_tts_region: "eastasia"
+
+  # BGM - Freesound（免费）
+  freesound_api_key: ""
+
+video:
+  resolution: "1080p"
+  model: "seeddance-1.5-pro"
+  max_concurrent: 3          # Atlas 并发限制，按实际调整
+  segment_max_duration: 12   # 单片段最大秒数
+  fps: 30
+
+output:
+  bgm_volume_db: -15         # BGM 相对台词的音量
+  subtitle: true
+  output_dir: "output/"
+
+cache:
+  enabled: true              # 断点续跑，已生成片段不重复请求
+  dir: "cache/"

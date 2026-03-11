@@ -1,0 +1,115 @@
+{
+  "characters": [
+    {
+      "name": "narrator",
+      "appearance": "neutral narrator, no visible character portrait required",
+      "voice_id": "narrator_01"
+    },
+    {
+      "name": "李明",
+      "appearance": "young adult, black hair, simple everyday clothing, natural expression, cinematic portrait",
+      "voice_id": "female_01"
+    },
+    {
+      "name": "王芳",
+      "appearance": "young adult, black hair, simple everyday clothing, natural expression, cinematic portrait",
+      "voice_id": "male_02"
+    }
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "emotion": "平静",
+      "visual_description": "nighttime cinematic scene with realistic atmosphere, natural lighting, steady camera, wide cinematic establishing shot",
+      "characters_in_scene": [
+        "narrator"
+      ],
+      "dialogues": [
+        {
+          "character": "narrator",
+          "text": "夜色沉沉，李明站在街口，风吹得衣角猎猎作响。",
+          "voice_id": "narrator_01",
+          "start_time": 0.0,
+          "duration": 0.0,
+          "audio_path": ""
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "emotion": "平静",
+      "visual_description": "cinematic scene adapted from a Chinese novel, natural lighting, steady camera, wide cinematic establishing shot",
+      "characters_in_scene": [
+        "李明"
+      ],
+      "dialogues": [
+        {
+          "character": "李明",
+          "text": "你终于来了。",
+          "voice_id": "female_01",
+          "start_time": 0.0,
+          "duration": 0.0,
+          "audio_path": ""
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "emotion": "平静",
+      "visual_description": "urban street cinematic scene with layered depth, natural lighting, steady camera, wide cinematic establishing shot",
+      "characters_in_scene": [
+        "narrator"
+      ],
+      "dialogues": [
+        {
+          "character": "narrator",
+          "text": "王芳从巷子里走出，目光复杂。",
+          "voice_id": "narrator_01",
+          "start_time": 0.0,
+          "duration": 0.0,
+          "audio_path": ""
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "emotion": "平静",
+      "visual_description": "cinematic scene adapted from a Chinese novel, natural lighting, steady camera, wide cinematic establishing shot",
+      "characters_in_scene": [
+        "王芳"
+      ],
+      "dialogues": [
+        {
+          "character": "王芳",
+          "text": "我没有别的选择。",
+          "voice_id": "male_02",
+          "start_time": 0.0,
+          "duration": 0.0,
+          "audio_path": ""
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "emotion": "平静",
+      "visual_description": "rain-soaked cinematic scene with realistic texture, natural lighting, steady camera, wide cinematic establishing shot",
+      "characters_in_scene": [
+        "narrator"
+      ],
+      "dialogues": [
+        {
+          "character": "narrator",
+          "text": "两人沉默地对视，远处传来闷雷。",
+          "voice_id": "narrator_01",
+          "start_time": 0.0,
+          "duration": 0.0,
+          "audio_path": ""
+        }
+      ]
+    }
+  ],
+  "_meta": {
+    "source_hash": "8316ab5144f79d2ae187140b2500ee4eb2baaeae",
+    "source_path": "/tmp/t2v_sample_v4.txt"
+  }
+}

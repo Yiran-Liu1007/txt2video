@@ -1,0 +1,6 @@
+anthropic
+aiohttp
+azure-cognitiveservices-speech
+ffmpeg-python
+pyyaml
+tqdm
